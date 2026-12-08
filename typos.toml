@@ -1,0 +1,9 @@
+[default]
+extend-ignore-re = ["\\b\\d{4}[A-Z]{2}\\b"]
+
+[default.extend-words]
+Supermarkten = "Supermarkten"
+Alle = "Alle"
+
+[files]
+extend-exclude = ["testdata/**", "golden/**", "go.sum"]
